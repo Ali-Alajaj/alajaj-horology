@@ -21,7 +21,7 @@ function assetManifest(): Plugin {
       if (source === id) return resolved;
     },
     load(source) {
-      if (source === resolved) return `export default ${JSON.stringify(list())};`;
+      if (source === resolved) return `export default ${JSON.stringify(list())}`;
     },
     configureServer(server) {
       const refresh = (file: string) => {
@@ -56,4 +56,8 @@ export default defineConfig(({ mode }) => ({
     },
   },
   server: { port: 5173, strictPort: false },
+  preview: {
+    host: '0.0.0.0',
+    allowedHosts: ['alajaj-horology.onrender.com'],
+  },
 }));
