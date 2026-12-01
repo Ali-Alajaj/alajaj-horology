@@ -88,7 +88,7 @@ export default function Configurator() {
               config={config}
               label="معاينة ثلاثية الأبعاد للساعة التي تصمّمها"
               className="cfg__canvas"
-              distance={phone ? 9 : 12.6}
+              distance={phone ? 10.2 : 12.6}
             />
             <p className="cfg__hint" aria-hidden="true">
               <svg viewBox="0 0 24 24">
